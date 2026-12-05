@@ -1,0 +1,7 @@
+streamlit
+SpeechRecognition
+cryptography
+numpy
+scipy
+gTTS
+imageio-ffmpeg
