@@ -20,8 +20,8 @@ This repository includes two versions designed for different use cases described
 
 |            **Edition**         |        **File**          |                 **Hosting**                |               **Speech Engine**           |                                              **Best For**                                            |
 | ------------------------------ | ------------------------ | ------------------------------------------ | ----------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-|       **v2 · Cloud Demo**      |    `appv2.py`            | Streamlit Cloud (`[Insert Live Demo URL]`) | `SpeechRecognition` (Google API) & `gTTS` | Instant browser testing of the FSK modem workflow. *(Unencrypted audio/text touches external APIs.)* |
-| **v3 · High-Security Offline** | `high_security_app_3.py` |           **Local Host Only**              | `faster-whisper` (`base.en`) & `pyttsx3`  | **Maximum privacy.** 100% offline execution—unencrypted voice and text never leave your hardware.    |
+|       **v2 · Cloud Demo**      |    `appv2.py`            | Streamlit Cloud (`https://stt-tts-encryption-nb7ajwzcokosvvmummx2ra.streamlit.app/`) | `SpeechRecognition` (Google API) & `gTTS` | Instant browser testing of the FSK modem workflow. *(Unencrypted audio/text touches external APIs.)* |
+| **v3 · High-Security Offline** | `high_security_app_v3.py` |           **Local Host Only**              | `faster-whisper` (`base.en`) & `pyttsx3`  | **Maximum privacy.** 100% offline execution—unencrypted voice and text never leave your hardware.    |
 
 
 # How It Works
@@ -48,10 +48,10 @@ git clone https://github.com/silverback1505/STT-TTS-Encryption.git
 cd STT-TTS-Encryption
 
 #2. Install v3 offline dependencies
-python -m pip install -r requirements-v3.txt
+python -m pip install -r requirements_v3.txt
 
 #3. Launch v3
-python -m streamlit run appV3.py
+python -m streamlit run high_security_app_v3.py
 ## Use code with caution.
 
 (Note: On first launch, faster-whisper downloads the ~145 MB base.en model once. Afterward, it runs completely offline.)
