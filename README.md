@@ -42,33 +42,37 @@ This repository includes two versions designed for different use cases described
 # Running Locally
 ## Option A: v3 High-Security Offline Edition (Recommended)
 •	Prerequisites: Python 3.9+, microphone/speakers. (Linux users also need sudo apt install espeak-ng for pyttsx3.)
-## bash
+
+
 #1. Clone the repository
-git clone https://github.com/silverback1505/STT-TTS-Encryption.git
-cd STT-TTS-Encryption
+
+    git clone https://github.com/silverback1505/STT-TTS-Encryption.git
+    cd STT-TTS-Encryption
 
 #2. Install v3 offline dependencies
-python -m pip install -r requirements_v3.txt
+
+    python -m pip install -r requirements_v3.txt
 
 #3. Launch v3
-python -m streamlit run high_security_app_v3.py
-## Use code with caution.
+
+    python -m streamlit run high_security_app_v3.py
+    
 
 (Note: On first launch, faster-whisper downloads the ~145 MB base.en model once. Afterward, it runs completely offline.)
 
 # Option B: v2 Cloud Demonstrator Locally
-## bash
-python -m pip install -r requirements.txt
-python -m streamlit run appv2.py
 
-##Use code with caution.
+    python -m pip install -r requirements.txt
 
-#Security Best Practices
-Use v3 for Sensitive Communications: Only run appV3.py locally when handling confidential messages so raw audio never touches cloud servers.
+    python -m streamlit run appv2.py
 
-Out-of-Band Passphrase Sharing: Never send your 12+ character passphrase over the same channel used to transmit encrypted_modem.wav.
 
-Do not use v2 for sensitive communications. Unencrypted audio data will be sent to 3rd party servers. 
+# Security Best Practices
+- Use v3 for Sensitive Communications: Only run appV3.py locally when handling confidential messages so raw audio never touches cloud servers.
 
-# This project is open source. 
+- Out-of-Band Passphrase Sharing: Never send your 12+ character passphrase over the same channel used to transmit encrypted_modem.wav.
+
+- Do not use v2 for sensitive communications. Unencrypted audio data will be sent to 3rd party servers. 
+
+This project is open source for educational review transparency.
 
