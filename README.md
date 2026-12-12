@@ -11,7 +11,7 @@ This application was developed by a student as an educational class project and 
 This is a Speech To Text (STT) – Text To Speech (TTS) Streamlit application that transcribes spoken voice, encrypts it with AES-256-GCM, and modulates the ciphertext into a Frequency-Shift Keying (FSK) acoustic modem signal which allows users to transmit encrypted voice messages over standard phone calls, voice notes, or radio channels without trusting third-party messaging platforms.
 
 # Why I Built This
-Most mainstream communication apps require users to trust a central company with their infrastructure, routing, or cloud storage. Even when platforms advertise privacy, centralized providers can potentially log communications, suffer data breaches, or be legally compelled to turn user data over to law enforcement and intelligence services.
+Most mainstream communication apps require users to trust a central company with their infrastructure, routing, or cloud storage. Centralized providers can log metadata, suffer data breaches, or expose private conversations to unauthorized third parties. This application explores how everyday users can encrypt voice communications locally without relying on centralized servers.
 This application was created to give everyday users an accessible, self-contained way to protect sensitive voice communications. By converting speech into authenticated ciphertext and encoding it as an acoustic modem signal (.wav), you can transmit private messages across ordinary voice channels and via file transfers where intermediaries and telecom carriers only hear harmless modem tones.
 
 # Two Versions: Cloud Hosted vs. Locally Hosted
