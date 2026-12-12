@@ -1,0 +1,7 @@
+streamlit
+numpy
+scipy
+cryptography
+imageio-ffmpeg
+faster-whisper
+pyttsx3
